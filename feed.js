@@ -162,7 +162,7 @@ document.addEventListener("click", e => {
       "url": base + "#post-" + post.id,
       "inLanguage": "nl-NL",
       "keywords": (post.tags || []).join(", "),
-      "image": post.afbeelding || undefined,
+      "image": post.afbeelding ? new URL(post.afbeelding, location.href).href : undefined,
       "articleBody": post.tekst,
       "author": { "@type": "Organization", "name": "Buren van Artis" },
       "publisher": {
