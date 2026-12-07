@@ -27,7 +27,34 @@ const FOTO_ORIGINEEL = "ℹ️ Onbewerkte foto, afkomstig uit de officiële docu
 
 const POSTS = [
 
-  // ---------- POST 18 (nieuwste) — Doe mee ----------
+  // ---------- POST 19 (nieuwste) — Greenwashing? ----------
+  {
+    id: "2026-12-07",
+    datum: "2026-12-07",
+    titel: "Greenwashing?",
+    tekst:
+`Artis presenteert het masterplan 2030 met een aanspraak op verduurzaming en vergroening. Maar klopt dat ook als je naar het totale plaatje kijkt?
+
+Het Dienstengebouw is nodig voor de WarmteKoudeOpslag die Artis van het gas af moet brengen. Maar moet dit gebouw deze afmeting hebben? Bijna 14 meter hoog en 72 meter lang?
+
+Een retorische vraag.
+
+Op de plek met het vraagteken blijkt een bullenstal gepland: een stal voor de mannetjesolifant die nodig is voor het olifantenfokprogramma van Artis. Zo’n mannetjesolifant mengt zich niet met de kudde en heeft veel ruimte voor zichzelf nodig: twee maal het oppervlak van de Oosterkerk! Weer een forse hoeveelheid steen erbij.
+
+Een baby olifantje trekt natuurlijk veel bezoekers, maar heeft het iets met duurzaamheid te maken?
+
+De parkeervoorziening is nog in beraad, maar Artis wil perse de 500 parkeerplaatsen behouden, ook als die maar voor een fractie van de tijd nodig zijn voor het aantal bezoekers. Op de vraag of Artis de inkomsten daarvan nodig heeft, zegt Artis soms ‘ja’ en soms ‘nee’.
+
+Op de recente vergadering van de Stadsdeelcommissie was een in Artis-zaken ingevoerde politica heel duidelijk: Artis kan niet zonder de inkomsten uit de parkeervoorziening.
+
+Duurzaamheid claimen en tegelijk auto’s lokken naar de stad?`,
+    tags: ["MasterplanArtis", "Entrepotdok", "LeefbareStad", "BurenVanArtis"],
+    afbeelding: "https://www.burenvanartis.nl/images/post12.png",
+    fotobijschrift: FOTO_AI,
+    knoppen: []
+  },
+
+  // ---------- POST 18 — Doe mee ----------
   {
     id: "2026-11-03",
     datum: "2026-11-03",
