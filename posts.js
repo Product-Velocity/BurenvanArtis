@@ -49,7 +49,7 @@ Op de recente vergadering van de Stadsdeelcommissie was een in Artis-zaken ingev
 
 Duurzaamheid claimen en tegelijk auto’s lokken naar de stad?`,
     tags: ["MasterplanArtis", "Entrepotdok", "LeefbareStad", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post12.png",
+    afbeelding: "/images/post12.png",
     fotobijschrift: FOTO_AI,
     knoppen: []
   },
@@ -89,7 +89,7 @@ Níet voor commerciële expansie in een woonwijk!
 
 Deel dit bericht met uw stadsdeelbestuurder of gemeenteraadslid. Laat ze horen wat ze liever níet horen!`,
     tags: ["Amsterdam", "Stadsontwikkeling", "LeefbareStad", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post3.png",
+    afbeelding: "/images/post3.png",
     fotobijschrift: FOTO_AI,
     knoppen: []
   },
@@ -114,7 +114,7 @@ Ondertussen worden de hoofdlijnen van het Masterplan doorgezet. De hoogbouw aan 
 
 Deel uw ervaringen met de participatie en uw mening over de plannen via ons contactformulier.`,
     tags: ["Participatie", "MasterplanArtis", "Plantagebuurt", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post13.png",
+    afbeelding: "/images/post13.png",
     knoppen: [{ label: "Naar het contactformulier", url: "/contact.html" }]
   },
 
@@ -140,7 +140,7 @@ Wij vragen Artis om een onafhankelijk verkeersonderzoek te laten uitvoeren: bren
 
 Onderteken het Manifest! Steun de WKO, maar kom in actie tegen nodeloze hoogbouw!`,
     tags: ["MasterplanArtis", "Entrepotdok", "LeefbareStad", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post16.png",
+    afbeelding: "/images/post16.png",
     fotobijschrift: FOTO_ORIGINEEL,
     knoppen: [{ label: "Teken het Manifest", url: MANIFEST_URL }]
   },
@@ -161,7 +161,7 @@ Dit is precies waar wij voor waarschuwen. Bezwaren die serieus klinken op een in
 
 Lees het volledige artikel in Het Parool (link hieronder). En teken het Manifest, vóórdat we over Artis hetzelfde verhaal moeten navertellen.`,
     tags: ["Stadsontwikkeling", "Participatie", "MasterplanArtis", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post14b.png",
+    afbeelding: "/images/post14b.png",
     knoppen: [{ label: "Lees het artikel in Het Parool", url: "https://www.parool.nl/amsterdam/de-buurt-had-gelijk-lomp-woonblok-aan-de-hoogte-kadijk-blokkeert-doorzichten-en-verdrukt-brug~b2ada9fbc/" }]
   },
 
@@ -178,7 +178,7 @@ Buren van Artis roept de gemeente op: toets de Artis-plannen nu écht op massa, 
 
 Deel dit bericht als u genoeg heeft van greenwashing ten koste van de Plantagebuurt!`,
     tags: ["Entrepotdok", "MasterplanArtis", "Stadsontwikkeling", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post6.png",
+    afbeelding: "/images/post6.png",
     fotobijschrift: FOTO_ORIGINEEL,
     knoppen: []
   },
@@ -197,7 +197,7 @@ Als Artis deze grenzen niet respecteert, komen er de volgende jaren ongetwijfeld
 
 TEKEN HET MANIFEST NÚ!`,
     tags: ["Plantagebuurt", "LeefbareStad", "MasterplanArtis", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post2.png",
+    afbeelding: "/images/post2.png",
     fotobijschrift: FOTO_AI,
     knoppen: [{ label: "Teken het Manifest nú!", url: MANIFEST_URL }]
   },
@@ -218,7 +218,7 @@ Gevolgen voor de buurt: meer schadelijke uitstoot, onveilige stoepen en straten,
 De Buren van Artis pleiten voor onafhankelijke contra-expertise: uitgebreid onderzoek naar de extra verkeersstromen als gevolg van Artis' plannen.
 Wilt u dat ook? Meld u aan onderaan de pagina!`,
     tags: ["Plantagebuurt", "Amsterdam", "LeefbareStad", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post4.png",
+    afbeelding: "/images/post4.png",
     fotobijschrift: FOTO_AI,
     knoppen: []
   },
@@ -235,7 +235,7 @@ Alle buren krijgen ermee te maken: meer drukte, meer auto's, meer fietsen op de 
 
 Kom op voor ons gezamenlijk belang! Teken het manifest.`,
     tags: ["Participatie", "MasterplanArtis", "Plantagebuurt", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post12.png",
+    afbeelding: "/images/post12.png",
     fotobijschrift: FOTO_AI,
     knoppen: [{ label: "Teken het Manifest", url: MANIFEST_URL }]
   },
@@ -258,7 +258,7 @@ NB: voor de gemiddelde Amsterdammer wordt Artis steeds onbereikbaarder. Véél t
 
 Wij vragen de gemeente: geef Artis niet voortdurend haar zin! En check héél goed wat alle grote plannen betekenen voor de Amsterdammers in de buurt.`,
     tags: ["MasterplanArtis", "Amsterdam", "Plantagebuurt", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post11.png",
+    afbeelding: "/images/post11.png",
     fotobijschrift: FOTO_AI,
     knoppen: []
   },
@@ -279,7 +279,7 @@ Maar wij willen keiharde garanties dat het getackeld wordt.
 
 Voorkom dat je straks zelf met de bewijslast zit! Teken het manifest.`,
     tags: ["Entrepotdok", "MasterplanArtis", "LeefbareStad", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post5.png",
+    afbeelding: "/images/post5.png",
     fotobijschrift: FOTO_AI,
     knoppen: [{ label: "Teken het Manifest", url: MANIFEST_URL }]
   },
@@ -295,7 +295,7 @@ Voorkom dat je straks zelf met de bewijslast zit! Teken het manifest.`,
 De Partij voor de Dieren waarschuwde al: de plannen gaan allereerst over horeca, kantoorruimtes en enorme technische installaties. Is dat nog te rijmen met alle steun die Artis krijgt van de gemeente?
 Met de gigantische kosten die een dagje Artis betekenen voor een gemiddeld Amsterdams gezin?`,
     tags: ["Artis", "MasterplanArtis", "BurenVanArtis", "LeefbareStad"],
-    afbeelding: "https://www.burenvanartis.nl/images/post10.png",
+    afbeelding: "/images/post10.png",
     knoppen: []
   },
 
@@ -315,7 +315,7 @@ Was dit niet allereerst een DIERENpark?
 
 De Buren van Artis trekken aan de bel: wil Amsterdam dit écht? Een grotendeels 19e-eeuwse wijk met een gigantische stenen vesting als middelpunt? Ten koste van Amsterdammers die hier wónen?`,
     tags: ["Entrepotdok", "MasterplanArtis", "Stadsontwikkeling", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post9.png",
+    afbeelding: "/images/post9.png",
     fotobijschrift: FOTO_ORIGINEEL,
     knoppen: []
   },
@@ -332,7 +332,7 @@ In Masterplan 2030 worden gebouwen gerestaureerd en historische zichtlijnen hers
 Maar bij elke restauratie staat ook een horecagelegenheid of een kantoorfunctie gepland.
 Artis' huishoudboekje rust zwaar op commerciële exploitatie. Méér bezoekers, meer horeca, meer kantoorruimte voor verhuur.`,
     tags: ["Artis", "MasterplanArtis", "Amsterdam", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post8.png",
+    afbeelding: "/images/post8.png",
     fotobijschrift: FOTO_AI,
     knoppen: []
   },
@@ -353,7 +353,7 @@ We hebben concreet voorgesteld die niet-technische functies elders in het park o
 
 Onderteken ons Manifest. Help ons de zon terug te vechten voordat de muur er staat.`,
     tags: ["Entrepotdok", "MasterplanArtis", "LeefbareStad", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post7.png",
+    afbeelding: "/images/post7.png",
     knoppen: [{ label: "Teken het Manifest", url: MANIFEST_URL }]
   },
 
@@ -371,7 +371,7 @@ De akoestiek van boten, terrassen en verkeer op de kade zal daardoor sterk verst
 
 Onze vraag: een onafhankelijk akoestisch onderzoek vóórdat de bouw onherroepelijk is. Vraag maar — of wij vragen het straks voor jouw slaapkamer.`,
     tags: ["Entrepotdok", "LeefbareStad", "MasterplanArtis", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post6.png",
+    afbeelding: "/images/post6.png",
     fotobijschrift: FOTO_ORIGINEEL,
     knoppen: []
   },
@@ -392,7 +392,7 @@ Wij vragen niet om beloftes. Wij eisen meetgaranties in het masterplan, met sanc
 
 Verduurzaming steunen we volledig. Slaaploos wakker liggen aan een mug die nooit weggaat: niet.`,
     tags: ["Plantagebuurt", "LeefbareStad", "MasterplanArtis", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post5.png",
+    afbeelding: "/images/post5.png",
     fotobijschrift: FOTO_AI,
     knoppen: []
   },
@@ -413,7 +413,7 @@ De Kalverstraat kan 60.000 bezoekers op een zaterdag verwerken omdat er brede st
 
 Onze vraag: onafhankelijke contra-expertise op de verkeersparagraaf van Masterplan 2030. Meld je aan onderaan de pagina — dan hoor je wanneer we die stap zetten.`,
     tags: ["Plantagebuurt", "Amsterdam", "LeefbareStad", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post4.png",
+    afbeelding: "/images/post4.png",
     fotobijschrift: FOTO_AI,
     knoppen: []
   },
@@ -432,7 +432,7 @@ Onze wijk is niet gebouwd op continue festivalstromen. Wat we missen in Masterpl
 
 Herken je dit al? Geef een +1 en deel het bericht met één buur. Straks doen we het samen. Alleen samen kunnen we er iets aan doen.`,
     tags: ["Plantagebuurt", "Amsterdam", "MasterplanArtis", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post3.png",
+    afbeelding: "/images/post3.png",
     fotobijschrift: FOTO_AI,
     knoppen: []
   },
@@ -449,7 +449,7 @@ In Masterplan 2030 wordt de aanname van 2 miljoen bezoekers gebruikt om hoogbouw
 
 Ken jij iemand die om de hoek van Artis woont, of vroeger woonde? Stuur ze dit bericht door. Iedereen moet weten wat er aankomt. Wie zwijgt stemt toe.`,
     tags: ["Artis", "MasterplanArtis", "Stadsontwikkeling", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post2.png",
+    afbeelding: "/images/post2.png",
     fotobijschrift: FOTO_AI,
     knoppen: []
   },
@@ -468,7 +468,7 @@ Het argument dat "dynamic pricing" de piek zal spreiden, is in de hele attractie
 
 Wij vragen: leg in Masterplan 2030 een harde bovengrens vast die past bij 14 hectare in een woonwijk. Niet 2 miljoen. En niet ten koste van deze buurt.`,
     tags: ["Artis", "MasterplanArtis", "Plantagebuurt", "BurenVanArtis"],
-    afbeelding: "https://www.burenvanartis.nl/images/post1.png",
+    afbeelding: "/images/post1.png",
     knoppen: []
   }
 ];
