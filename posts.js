@@ -50,6 +50,33 @@ Duurzaamheid claimen en tegelijk auto’s lokken naar de stad? Beoordeel het geh
     knoppen: [{ label: "Teken het Manifest", url: MANIFEST_URL }]
   },
 
+  // ---------- POST 20 — Inspreekavond Stadsdeelcommissie (3 december) ----------
+  {
+    id: "2026-12-03",
+    datum: "2026-12-03",
+    titel: "Inspreekavond Stadsdeelcommissie: slechts één bewoner sprak in. Dat moet de volgende keer anders.",
+    tekst:
+`Afgelopen week sprak de Stadsdeelcommissie over de parkeervoorzieningen van Artis. Van alle buurtbewoners nam er één het woord. Dat moet de volgende keer anders.
+
+WAT WE HOORDEN
+• PRO diende een voorstel in dat een onafhankelijke onderbouwing vraagt van de 500 parkeerplaatsen: wat betekent het voor de uitstraling, de verkeersbewegingen, de veiligheid en het autoverkeer? En welke alternatieven zijn er, zoals carpoolen, pendelbussen of een reserveringssysteem?
+• D66 vroeg hoe bewoners worden geïnformeerd. Goede vraag!
+• De VVD hield een betoog dat vrijwel één op één Artis' standpunt volgde: de 500 plekken zijn nodig voor de exploitatierekening. Dan blijven er twee vragen over. Artis mikt niet meer op 2 miljoen bezoekers, hoe valt dat te rijmen? En wie betaalt de ondergrondse garage of de hoge garage met meerdere parkeerlagen?
+• De VVD noemde ook het participatieproces goed. Maar het mediationtraject heeft de buurt niet verder geholpen, en Artis heeft zelf al twee keer excuses gemaakt voor de participatie rond het Dienstengebouw.
+• Het Dagelijks Bestuur zei dat het ruimtelijk kader nog niet af is en pas naar de commissie gaat als het af is. Ook noemde het gemeentebeleid dat touringcars op eigen terrein moeten parkeren.
+
+WAT WIJ WILLEN
+1. Praat over de som der delen, niet over elk gebouw apart: Dienstengebouw, paviljoen, parkeerdek, olifantenverblijf. Met alle afmetingen op tafel.
+2. Duidelijkheid over geluid en grondwater bij het Dienstengebouw: laagfrequent geluid en de grote hoeveelheid onttrokken water.
+3. Het zijn wensen van Artis, geen moetjes.
+
+Wilt u de volgende keer meespreken? Inspreken kost vijf minuten en maakt verschil. Wij helpen u met de tekst. Meld u via het contactformulier.`,
+    tags: ["Stadsdeelcommissie", "Participatie", "MasterplanArtis", "BurenVanArtis"],
+    afbeelding: "/images/post12.png",
+    fotobijschrift: FOTO_AI,
+    knoppen: [{ label: "Ik wil inspreken", url: "/contact.html" }]
+  },
+
   // ---------- POST 18 — Doe mee ----------
   {
     id: "2026-11-03",
