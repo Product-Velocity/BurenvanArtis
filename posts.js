@@ -85,7 +85,7 @@ Wilt u de volgende keer meespreken? Inspreken kost vijf minuten en maakt verschi
     tekst:
 `Als u vandaag niets doet, ligt de eerste vergunning voor onderdelen van Masterplan 2030 er binnenkort.
 
-Als 100 buren van Artis nú tekenen, kunnen we gezamenlijk Artis terugdwingen naar de tekentafel. Als 1000 huishoudens elk 15 euro bijdragen, kunnen we een onafhankelijke verkeers-contra-expertise laten uitvoeren die de gemeente niet kan negeren.
+Als 1000 buren van Artis nú tekenen, kunnen we gezamenlijk Artis terugdwingen naar de tekentafel. Als 1000 huishoudens elk 15 euro bijdragen, kunnen we een onafhankelijke verkeers-contra-expertise laten uitvoeren die de gemeente niet kan negeren.
 
 WAT KUNT Ú DOEN?
 ✍️ Onderteken het Manifest van Buren van Artis via de knop hieronder
