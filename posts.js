@@ -31,27 +31,23 @@ const POSTS = [
   {
     id: "2026-12-07",
     datum: "2026-12-07",
-    titel: "Greenwashing?",
+    titel: "Greenwashing? Duurzaam heet het, maar ondertussen groeit de steen én de parkeergarage.",
     tekst:
-`Artis presenteert het masterplan 2030 met een aanspraak op verduurzaming en vergroening. Maar klopt dat ook als je naar het totale plaatje kijkt?
+`Artis presenteert Masterplan 2030 als verduurzaming en vergroening. Klopt dat als je naar het totale plaatje kijkt?
 
-Het Dienstengebouw is nodig voor de WarmteKoudeOpslag die Artis van het gas af moet brengen. Maar moet dit gebouw deze afmeting hebben? Bijna 14 meter hoog en 72 meter lang?
+Het Dienstengebouw is nodig voor de WarmteKoudeOpslag waarmee Artis van het gas af gaat. Prima. Maar moet dat gebouw 14 meter hoog en 74 meter lang zijn? De gemeentelijke Commissie Omgevingskwaliteit adviseerde in december 2024 al een lager gebouw en schreef in februari 2026 dat het "niet goed past" langs het Entrepotdok. Onze vragen over laagfrequent geluid van de WKO en over de grote hoeveelheid onttrokken grondwater zijn nog steeds niet beantwoord.
 
-Een retorische vraag.
+Op de plek met het vraagteken blijkt een stal gepland voor de mannetjesolifant van het fokprogramma: twee keer het oppervlak van de Oosterkerk. Weer een flinke hoeveelheid steen erbij. Een baby-olifantje trekt veel bezoekers, maar heeft het iets met duurzaamheid te maken?
 
-Op de plek met het vraagteken blijkt een bullenstal gepland: een stal voor de mannetjesolifant die nodig is voor het olifantenfokprogramma van Artis. Zo’n mannetjesolifant mengt zich niet met de kudde en heeft veel ruimte voor zichzelf nodig: twee maal het oppervlak van de Oosterkerk! Weer een forse hoeveelheid steen erbij.
+Dan het parkeren. Artis mikt inmiddels op circa 1,4 miljoen bezoekers, niet meer op 2 miljoen, maar wil toch 500 parkeerplaatsen behouden, in een stad die autoluw wil worden. En wie betaalt een ondergrondse garage of een hoge garage met meerdere parkeerlagen, als Artis en de gemeente zeggen dat daar geen geld voor is?
 
-Een baby olifantje trekt natuurlijk veel bezoekers, maar heeft het iets met duurzaamheid te maken?
+Goed nieuws: de Stadsdeelcommissie nam een voorstel aan dat Artis móét onderbouwen waarom het 500 parkeerplaatsen nodig heeft. Dat is precies de vraag die wij al lang stellen.
 
-De parkeervoorziening is nog in beraad, maar Artis wil perse de 500 parkeerplaatsen behouden, ook als die maar voor een fractie van de tijd nodig zijn voor het aantal bezoekers. Op de vraag of Artis de inkomsten daarvan nodig heeft, zegt Artis soms ‘ja’ en soms ‘nee’.
-
-Op de recente vergadering van de Stadsdeelcommissie was een in Artis-zaken ingevoerde politica heel duidelijk: Artis kan niet zonder de inkomsten uit de parkeervoorziening.
-
-Duurzaamheid claimen en tegelijk auto’s lokken naar de stad?`,
+Duurzaamheid claimen en tegelijk auto’s lokken naar de stad? Beoordeel het geheel, niet de losse stukjes. Teken het Manifest: bijna 600 buren gingen u voor.`,
     tags: ["MasterplanArtis", "Entrepotdok", "LeefbareStad", "BurenVanArtis"],
     afbeelding: "/images/post12.png",
     fotobijschrift: FOTO_AI,
-    knoppen: []
+    knoppen: [{ label: "Teken het Manifest", url: MANIFEST_URL }]
   },
 
   // ---------- POST 18 — Doe mee ----------
