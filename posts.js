@@ -54,17 +54,18 @@ Duurzaamheid claimen en tegelijk auto’s lokken naar de stad? Beoordeel het geh
   {
     id: "2026-11-03",
     datum: "2026-11-03",
-    titel: "Wat één huishouden niet kan, kunnen 240 huishoudens wel. Help ook mee en houd Artis in toom!",
+    titel: "Wat één huishouden niet kan, kunnen 1000 huishoudens wel. Help ook mee en houd Artis in toom!",
     tekst:
 `Als u vandaag niets doet, ligt de eerste vergunning voor onderdelen van Masterplan 2030 er binnenkort.
 
-Als 100 buren van Artis nú tekenen, kunnen we gezamenlijk Artis terugdwingen naar de tekentafel. Als 240 huishoudens elk 15 euro bijdragen, kunnen we een onafhankelijke verkeers-contra-expertise laten uitvoeren die de gemeente niet kan negeren.
+Als 100 buren van Artis nú tekenen, kunnen we gezamenlijk Artis terugdwingen naar de tekentafel. Als 1000 huishoudens elk 15 euro bijdragen, kunnen we een onafhankelijke verkeers-contra-expertise laten uitvoeren die de gemeente niet kan negeren.
 
 WAT KUNT Ú DOEN?
 ✍️ Onderteken het Manifest van Buren van Artis via de knop hieronder
 📬 Meld u aan voor de mailinglijst onderaan de pagina`,
     tags: ["BurenVanArtis", "Participatie", "Plantagebuurt", "Amsterdam"],
-    afbeelding: "https://picsum.photos/seed/samen18/1200/900",
+    afbeelding: "/images/post9.png",
+    fotobijschrift: FOTO_ORIGINEEL,
     knoppen: [{ label: "JA, IK TEKEN HET MANIFEST!", url: MANIFEST_URL }]
   },
 
