@@ -64,7 +64,8 @@ WAT KUNT Ú DOEN?
 ✍️ Onderteken het Manifest van Buren van Artis via de knop hieronder
 📬 Meld u aan voor de mailinglijst onderaan de pagina`,
     tags: ["BurenVanArtis", "Participatie", "Plantagebuurt", "Amsterdam"],
-    afbeelding: "https://picsum.photos/seed/samen18/1200/900",
+    afbeelding: "/images/post9.png",
+    fotobijschrift: FOTO_ORIGINEEL,
     knoppen: [{ label: "JA, IK TEKEN HET MANIFEST!", url: MANIFEST_URL }]
   },
 
